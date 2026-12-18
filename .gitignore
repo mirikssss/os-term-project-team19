@@ -1,0 +1,6 @@
+/server
+/worker
+/client
+jobs.log
+out/
+tests/run/
